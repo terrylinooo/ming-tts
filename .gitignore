@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+ming-tts-output/
+# models, environments and audio never go in the repo
+*.gguf
+*.safetensors
+models/
+audio.cpp/
+venv*/
+.venv*/
+*.wav
+*.mp3
+*.m4a
+*.ogg

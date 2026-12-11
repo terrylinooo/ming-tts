@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ming TTS (local)"
+  short_description: "Read lines aloud, design voices and clone voices locally with Ming 3.0 TTS"
+policy:
+  allow_implicit_invocation: true
